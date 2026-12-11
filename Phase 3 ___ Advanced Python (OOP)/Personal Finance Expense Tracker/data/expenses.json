@@ -1,0 +1,58 @@
+[
+    {
+        "expense_id": "EXP001",
+        "title": "Grocery Shopping",
+        "category": "Food",
+        "amount": 8500.0,
+        "date": "09-07-2026 12:44:03 PM"
+    },
+    {
+        "expense_id": "EXP002",
+        "title": "Petrol",
+        "category": "Transport",
+        "amount": 4500.0,
+        "date": "09-07-2026 12:44:43 PM"
+    },
+    {
+        "expense_id": "EXP003",
+        "title": "Netflix Subscription",
+        "category": "Entertainment",
+        "amount": 1500.0,
+        "date": "09-07-2026 12:45:15 PM"
+    },
+    {
+        "expense_id": "EXP004",
+        "title": "University Fee",
+        "category": "Education",
+        "amount": 45000.0,
+        "date": "09-07-2026 12:45:46 PM"
+    },
+    {
+        "expense_id": "EXP005",
+        "title": "Electricity Bill",
+        "category": "Bills",
+        "amount": 9800.0,
+        "date": "09-07-2026 12:46:37 PM"
+    },
+    {
+        "expense_id": "EXP006",
+        "title": "House Rent",
+        "category": "Rent",
+        "amount": 30000.0,
+        "date": "09-07-2026 12:47:08 PM"
+    },
+    {
+        "expense_id": "EXP007",
+        "title": "Restaurant Dinner",
+        "category": "Food",
+        "amount": 3200.0,
+        "date": "09-07-2026 12:47:41 PM"
+    },
+    {
+        "expense_id": "EXP008",
+        "title": "New Shoes",
+        "category": "Shopping",
+        "amount": 7200.0,
+        "date": "09-07-2026 12:48:10 PM"
+    }
+]

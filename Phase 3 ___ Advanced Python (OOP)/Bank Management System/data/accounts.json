@@ -1,0 +1,14 @@
+[
+    {
+        "account_number": "F2023266982",
+        "account_holder": "Malik Umair",
+        "pin": "1234",
+        "balance": 10000.0
+    },
+    {
+        "account_number": "F2023266996",
+        "account_holder": "Muhammad Hamza Shahzad",
+        "pin": "1234",
+        "balance": 14000.0
+    }
+]
